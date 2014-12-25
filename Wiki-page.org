@@ -1,0 +1,15 @@
+
+* API
+|Function|Return|
+|getDeaths(Player)|Int deaths|
+|getJoins(Player)|Int joins|
+|getDrops(Player)|Int drops|
+
+* CONFIG
+
+|Param|Value|
+|host|"127.0.0.1" or other|
+|port|3306|
+|user|user mysql|
+|password| password mysql user|
+|database| which database you prefer|
