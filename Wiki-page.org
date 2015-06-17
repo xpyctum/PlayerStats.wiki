@@ -1,5 +1,5 @@
 
-* API
+* API Functions
 |Function|Return|
 |getDeaths(Player)|null or int deaths|
 |getJoins(Player) |null or int joins |
@@ -13,9 +13,9 @@
 
 * CONFIG
 
-|Param|Value|
-|host|"127.0.0.1" or other|
-|port|3306|
-|user|user mysql|
-|password| password mysql user|
-|database| which database you prefer|
+|Param      |Value                     |
+|host       |"127.0.0.1" or other      |
+|port       |3306                      |
+|user       |user mysql                |
+|password   | password mysql user      |
+|database   | which database you prefer|
