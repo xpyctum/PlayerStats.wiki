@@ -2,11 +2,14 @@
 * API
 |Function|Return|
 |getDeaths(Player)|null or int deaths|
-|getJoins(Player) | null or int joins|
-|getDrops(Player) |null or int drops|
-|getKills(Player) |null or int kills |
+|getJoins(Player) |null or int joins |
+|getDrops(Player) |null or int drops |
+|getQuits(Player) |null or int quits |
+|getBreaks(Player)|null or int breaks|
+|getPlaces(Player)|null or int places|
 |getChats(Player) |null or int chats |
-|getKicks(Player) |null or int kicks |
+|getAll(Player) |null or array |
+
 
 * CONFIG
 
