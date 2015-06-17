@@ -2,7 +2,7 @@
 * API
 |Function|Return|
 |getDeaths(Player)|int deaths|
-|getJoins(Player)|int joins|
+|getJoins(Player)| null|int joins|
 |getDrops(Player)|int drops|
 |getKills(Player)|int kills
 
