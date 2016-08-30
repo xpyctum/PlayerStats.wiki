@@ -1,5 +1,8 @@
 
 * API Functions
+All functions can input the Player object and can return nothing (null) or number. (or array, if this is getAll())
+The API usage is very simple!
+
 |Function|Return|
 |getDeaths(Player)|null or int deaths|
 |getJoins(Player) |null or int joins |
@@ -12,7 +15,7 @@
 
 
 * CONFIG
-
+At the config file we store your authorization data for connection to your database. 
 |Param      |Value                     |
 |host       |"127.0.0.1" or other      |
 |port       |3306                      |
